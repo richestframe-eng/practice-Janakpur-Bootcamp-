@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1</title>
+
+    <!-- ------ Poppins Font ------ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ----- INTERNAL CSS ----- -->
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            box-sizing: border-box;
+        }
+
+        .container{
+            width: 100%;
+            height: auto;
+            background-color: rgba(238, 237, 237, 0.925);
+        }
+
+        header, footer{
+            width: 100%;
+            height: 45px;
+            background-color: rgba(0, 0, 124, 0.938);
+            padding: 10px;
+        }
+
+        header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header a{
+            color: white;
+            text-decoration: none;
+        }
+
+        header ul{
+            list-style: none;
+            display: flex;
+        }
+
+        ul li{
+            margin-left: 20px;
+        }
+
+        .content{
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 15px 0;
+        }
+
+        .content .drinks{
+            width: 430px;
+        }
+
+        .drinks h3, .foods h3{
+            font-size: 20px;
+            font-weight: 600;
+            margin: 7px 0;
+        }
+
+        .drinks table{
+            width: 100%;
+        }
+
+        .drinks table tr th, table tr td{
+            padding: 5px 10px 5px;
+        }
+
+        .drinks table th{
+            background-color: rgba(0, 0, 124, 0.938);
+            color: #fff;
+            font-weight: 600;
+            text-align: left;
+            padding: 5px 10px 5px;
+        }
+
+        .drinks table tr td{
+            border-bottom: 1px solid gray;
+            border-left: 0;
+        }
+
+        .foods h3{
+            margin-top: 40px;
+        }
+
+        .foods .cards{
+            width: 750px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-bottom: 13px;
+        }
+
+        .cards .card{
+            width: 45%;
+            background-color: #fff;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #eee;
+            box-shadow:  0 0 2px #918e8ed7;
+            text-align: center;
+            position: relative;
+        }
+
+        .card h5{
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        .card p{
+            color: #555555;
+            font-size: 15px;
+        }
+
+        .card span{
+            display: inline-block;
+            padding: 0 8px;
+            border-radius: 15px;
+            color: #fff;
+            font-size: 10px;
+            font-weight: 500;
+            background-color: orange;
+            position: absolute;
+            top: 5px;
+            right: 5px;
+        }
+
+        footer{
+            color: #fff;
+            text-align: center;
+        }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+        <header>
+            <b><a href="index.html">Chandra's Cafe</a></b>
+            <ul>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </header>
+        <div class="content">
+            <div class="drinks">
+                <h3>Drinks price list</h3>
+                <table>
+                    <tr>
+                        <th>Item</th>
+                        <th>Price</th>
+                    </tr>
+                    <tr>
+                        <td>Tea</td>
+                        <td>Rs. 30</td>
+                    </tr>
+                    <tr>
+                        <td>Coffee</td>
+                        <td>Rs. 60</td>
+                    </tr>
+                    <tr>
+                        <td>Lassi</td>
+                        <td>Rs. 80</td>
+                    </tr>
+                </table>
+            </div>
+            <div class="foods">
+                <h3>Food menu</h3>
+                <div class="cards">
+                    <div class="card">
+                        <h5>Thukpa</h5>
+                        <p>Rs. 180</p>
+                    </div>
+                    <div class="card">
+                        <h5>Momo</h5>
+                        <p>Rs. 150</p>
+                        <span>Most Popular</span>
+                    </div>
+                    <div class="card">
+                        <h5>Chow Mein</h5>
+                        <p>Rs. 120</p>
+                    </div>
+                    <div class="card">
+                        <h5>Sel Roti</h5>
+                        <p>Rs. 50</p>
+                    </div>
+                    <div class="card">
+                        <h5>Samosa</h5>
+                        <p>Rs. 40</p>
+                    </div>
+                    <div class="card">
+                        <h5>Dal Bhat</h5>
+                        <p>Rs. 200</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <footer>
+            &copy; 2026 Chandra's Cafe &dot; Day 1-4 review build, Jankapur Bootcamp
+        </footer>
+    </div>
+  </body>
+</html>
